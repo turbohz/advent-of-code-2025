@@ -8,8 +8,6 @@ pub trait Solution {
 	const DAY: i32;
 	const PART: Part;
 
-	// NOTICE: Using impl Diplay causes lifetime issues when calling
-	// `aoc_driver::calculate_and_post`
 	fn solve(input:&str) -> anyhow::Result<impl Display>;
 
 	fn try_submit() -> Result<(),AppError> {
@@ -30,7 +28,6 @@ pub trait Solution {
 			&cookie, YEAR, Self::DAY, Self::PART,
 			Some(format!("inputs/{}.txt",Self::DAY)),
 			Some(format!("cache/{}.json",Self::DAY)),
-			// NOTICE: Using Solution::solve directly causes lifetimes issue
 			solve
 		).map_err(|e| {
 			let msg = format!("Solution for day {} rejected: {e:?}",Self::DAY);
