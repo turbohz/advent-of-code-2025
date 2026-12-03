@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 anyhow = "1.0.102"
-aoc_driver = "0.3.6"
+aoc_driver = { version = "0.4.0", git = "https://github.com/turbohz/aoc_driver.git", branch = "thz" }
 derive_more = { version = "2", features = ["full"] }
 funty = "3.0.0-rc2"
 heapless = "0.9"
