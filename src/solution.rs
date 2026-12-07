@@ -1,4 +1,4 @@
-use std::fmt::Display;
+use std::{fmt::Display, path::PathBuf};
 
 use aoc_driver::Part;
 
@@ -24,10 +24,15 @@ pub trait Solution {
 			}
 		};
 
+		let day = Self::DAY.to_string();
+
+		let input_file = PathBuf::from("data/inputs/").join(&day).with_extension("txt");
+		let cache_file = PathBuf::from("data/cache/").join(&day).with_extension("json");
+
 		aoc_driver::calculate_and_post(
 			&cookie, YEAR, Self::DAY, Self::PART,
-			Some(format!("inputs/{}.txt",Self::DAY)),
-			Some(format!("cache/{}.json",Self::DAY)),
+			Some(input_file),
+			Some(cache_file),
 			solve
 		).map_err(|e| {
 			let msg = format!("Solution for day {} rejected: {e:?}",Self::DAY);
