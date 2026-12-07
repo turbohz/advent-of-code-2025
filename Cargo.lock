@@ -35,6 +35,7 @@ dependencies = [
  "heapless",
  "indoc",
  "itertools",
+ "macro_rules_attribute",
  "microlp",
  "num",
  "paste",
@@ -48,7 +49,7 @@ dependencies = [
 [[package]]
 name = "aoc_driver"
 version = "0.4.1"
-source = "git+https://github.com/turbohz/aoc_driver.git?branch=thz#13f0a0df832f12d471e0c126a77cbc98acaf67ba"
+source = "git+https://github.com/turbohz/aoc_driver.git?branch=thz#1e128b022317e8c0ec9d7744e2859f715adc8098"
 dependencies = [
  "chrono",
  "serde",
@@ -377,6 +378,22 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "34080505efa8e45a4b816c349525ebe327ceaa8559756f0356cba97ef3bf7432"
 
 [[package]]
+name = "macro_rules_attribute"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b3ae8f6d608c795738406608304d30a2dfbdc8e58e44f7ba43236da5208ded3c"
+dependencies = [
+ "macro_rules_attribute-proc_macro",
+ "pastey",
+]
+
+[[package]]
+name = "macro_rules_attribute-proc_macro"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fc04a4c58212d57930a24bf47d3fa87485264a3a054e9c10e042eb373573ad3c"
+
+[[package]]
 name = "matrixmultiply"
 version = "0.3.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -512,6 +529,12 @@ name = "paste"
 version = "1.0.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
+
+[[package]]
+name = "pastey"
+version = "0.2.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2ee67f1008b1ba2321834326597b8e186293b049a023cdef258527550b9935b4"
 
 [[package]]
 name = "peg"

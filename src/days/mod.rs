@@ -27,6 +27,7 @@ use indoc::indoc;
 use aoc_driver::Part;
 use peg::{error::ParseError, str::LineCol};
 use std::convert::identity;
+use macro_rules_attribute::apply;
 
 trait Ok<T> {
 	fn ok(self) -> anyhow::Result<T>;

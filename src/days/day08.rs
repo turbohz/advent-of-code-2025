@@ -214,6 +214,7 @@ fn circuit_group_graph<N,E:Default>(graph:UnGraph<N,E>) -> UnGraph<GroupId,E> {
 	colored_graph
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -251,6 +252,7 @@ impl Part1 {
 	}
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -293,8 +295,6 @@ impl Solution for Part2 {
 
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {

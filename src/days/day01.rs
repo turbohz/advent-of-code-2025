@@ -1,6 +1,7 @@
 // https://adventofcode.com/2025/day/1
 
 use super::*;
+use macro_rules_attribute::apply;
 use num::Zero;
 
 #[derive(Clone, Copy)]
@@ -73,6 +74,7 @@ peg::parser! {
 	}
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -96,6 +98,7 @@ impl Solution for Part1 {
 	}
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -146,12 +149,9 @@ impl Solution for Part2 {
 				zero_crossed += inc;
 			}
 		}
-
 		zero_crossed.ok()
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {

@@ -46,6 +46,7 @@ fn has_eq_chunks_of(str:&str, chunk_size:usize) -> bool {
 
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -82,6 +83,7 @@ impl Solution for Part1 {
 }
 
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -117,8 +119,6 @@ impl Solution for Part2 {
 		total.ok()
 	}
 }
-
-submit! { Part1, Part2 }
 
 
 #[cfg(test)]

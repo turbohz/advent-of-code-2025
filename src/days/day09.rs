@@ -113,6 +113,7 @@ fn tile_area(l1:Location,l2:Location) -> usize {
 	width * height
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -394,6 +395,7 @@ fn get_areas<Itr:Clone+Iterator<Item=RectCorner>>(tl:Itr,br:Itr,all:&[CornerDesc
 		})
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -464,8 +466,6 @@ impl Solution for Part2 {
 		std::cmp::max(max_uncut.1,max_uncut_rev.1).ok()
 	}
 }
-
-submit!(Part1,Part2);
 
 #[cfg(test)]
 mod test {

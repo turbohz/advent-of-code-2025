@@ -41,22 +41,25 @@ pub trait Solution {
 	}
 }
 
-#[allow(unused_macros)]
 macro_rules! submit {
-	($($part:ty),+) => {
-		#[cfg(all(test,feature="solve"))]
-		mod submit {
-			use super::*;
-			$(
-				::paste::paste! {
-				#[test]
-					fn [<test_ $part:lower _submit>]()-> Result<(), $crate::AppError> {
-						<$part as $crate::days::Solution>::try_submit()
-					}
-				}
-			)+
+	(
+		$(#[$struct_meta:meta])*
+		$struct_vis:vis
+		struct $StructName:ident
+		$($rest:tt)?
+	) => {
+		$(#[$struct_meta])*
+		$struct_vis
+		struct $StructName
+		$($rest)*
+		::paste::paste! {
+			#[test]
+			#[cfg(all(test,feature="solve"))]
+			fn [<test_ $StructName:lower _submit>]()-> Result<(), $crate::AppError> {
+				<$StructName as $crate::days::Solution>::try_submit()
+			}
 		}
-	}
+	};
 }
 
 #[allow(unused_imports)]

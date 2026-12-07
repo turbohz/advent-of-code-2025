@@ -30,6 +30,7 @@ fn parse(input:&str) -> (Vec<RangeInclusive<usize>>,impl Iterator<Item=usize>) {
 	(ranges,ids)
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -98,6 +99,7 @@ impl FreshRange {
 	}
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -148,8 +150,6 @@ impl Solution for Part2 {
 		.ok()
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {

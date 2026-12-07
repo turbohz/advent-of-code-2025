@@ -216,6 +216,7 @@ impl<Itr> From<Itr> for ShapeDict
 	}
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -272,8 +273,6 @@ impl Solution for Part1 {
 		}
 	}
 }
-
-submit! { Part1 }
 
 #[cfg(test)]
 mod test {

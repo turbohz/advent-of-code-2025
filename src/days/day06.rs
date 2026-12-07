@@ -96,6 +96,7 @@ fn compute_cols(operands:Vec<Vec<usize>>,operators:Vec<Op>) -> Vec<usize> {
 		.collect_vec()
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -126,6 +127,7 @@ fn transposed_chunks(lines:Vec<&str>)-> Vec<String> {
 		.collect_vec()
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -168,8 +170,6 @@ impl Solution for Part2 {
 			.ok()
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {

@@ -196,6 +196,7 @@ impl TryFrom<&str> for DeviceMap {
 	}
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -219,6 +220,7 @@ impl Solution for Part1 {
 	}
 }
 
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -325,8 +327,6 @@ impl Solution for Part2 {
 		total.to_string().ok()
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {

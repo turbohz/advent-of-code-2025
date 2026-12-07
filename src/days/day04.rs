@@ -129,6 +129,7 @@ peg::parser! {
 
 }
 
+#[apply(submit)]
 struct Part1;
 
 impl Solution for Part1 {
@@ -147,6 +148,7 @@ impl Solution for Part1 {
 		.ok()
 	}
 }
+#[apply(submit)]
 struct Part2;
 
 impl Solution for Part2 {
@@ -177,8 +179,6 @@ impl Solution for Part2 {
 		}
 	}
 }
-
-submit! { Part1, Part2 }
 
 #[cfg(test)]
 mod test {
