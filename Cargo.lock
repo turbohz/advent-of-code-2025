@@ -48,9 +48,10 @@ dependencies = [
 
 [[package]]
 name = "aoc_driver"
-version = "0.4.1"
-source = "git+https://github.com/turbohz/aoc_driver.git?branch=thz#1e128b022317e8c0ec9d7744e2859f715adc8098"
+version = "0.4.2"
+source = "git+https://github.com/turbohz/aoc_driver.git?branch=thz#cc495140a3354c9c75a162ddc8d8a822569701fe"
 dependencies = [
+ "anyhow",
  "chrono",
  "serde",
  "serde_json",

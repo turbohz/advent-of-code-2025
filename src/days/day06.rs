@@ -96,11 +96,12 @@ fn compute_cols(operands:Vec<Vec<usize>>,operators:Vec<Op>) -> Vec<usize> {
 		.collect_vec()
 }
 
-#[apply(submit)]
+#[cfg_attr(feature = "submit", apply(submit))]
 struct Part1;
 
 impl Solution for Part1 {
 
+	const YEAR: i32 = YEAR;
 	const DAY: i32 = 6;
 	const PART: Part = Part::Part1;
 
@@ -127,11 +128,12 @@ fn transposed_chunks(lines:Vec<&str>)-> Vec<String> {
 		.collect_vec()
 }
 
-#[apply(submit)]
+#[cfg_attr(feature = "submit", apply(submit))]
 struct Part2;
 
 impl Solution for Part2 {
 
+	const YEAR: i32 = YEAR;
 	const DAY: i32 = 6;
 	const PART: Part = Part::Part2;
 

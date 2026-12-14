@@ -65,11 +65,12 @@ peg::parser! {
 	}
 }
 
-#[apply(submit)]
+#[cfg_attr(feature = "submit", apply(submit))]
 struct Part1;
 
 impl Solution for Part1 {
 
+	const YEAR: i32 = YEAR;
 	const DAY: i32 = 3;
 	const PART: Part = Part::Part1;
 
@@ -86,11 +87,12 @@ impl Solution for Part1 {
 	}
 }
 
-#[apply(submit)]
+#[cfg_attr(feature = "submit", apply(submit))]
 struct Part2;
 
 impl Solution for Part2 {
 
+	const YEAR: i32 = YEAR;
 	const DAY: i32 = 3;
 	const PART: Part = Part::Part2;
 

@@ -216,11 +216,12 @@ impl<Itr> From<Itr> for ShapeDict
 	}
 }
 
-#[apply(submit)]
+#[cfg_attr(feature = "submit", apply(submit))]
 struct Part1;
 
 impl Solution for Part1 {
 
+	const YEAR: i32 = YEAR;
 	const DAY: i32 = 12;
 	const PART: Part = Part::Part1;
 

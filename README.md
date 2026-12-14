@@ -19,18 +19,18 @@ the intention is to choose approches that are interesting to me.
 
 ## Submission
 
-The solutions submission are performed by test functions gated with the "solve" feature.
+The solutions submission are performed by test functions gated with the "submit" feature.
 
 ```
 # All
-cargo test --release --features solve
+cargo test --release --features submit
 # One
-cargo test --release --features solve day\d{2}::submit
+cargo test --release --features submit day\d{2}::submit
 ```
 
 ## Next-test report
 
-Output for `cargo nextest run --release --features solve submit`
+Output for `cargo nextest run --release --features submit submit`
 
 ```
  Nextest run ID a09f7412-896d-4bc6-9507-375eaf099a4a with nextest profile: default

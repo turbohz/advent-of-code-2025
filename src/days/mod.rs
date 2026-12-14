@@ -3,7 +3,9 @@
 mod util;
 use util::*;
 
-use super::solution::*;
+pub const YEAR:i32 = 2025;
+
+use aoc_driver::solve::*;
 
 mod day01;
 mod day02;

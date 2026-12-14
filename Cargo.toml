@@ -6,7 +6,7 @@ edition = "2024"
 [dependencies]
 macro_rules_attribute = "0.2.3"
 anyhow = "1.0.102"
-aoc_driver = { version = "0.4.1", git = "https://github.com/turbohz/aoc_driver.git", branch = "thz" }
+aoc_driver = { version = "0.4.2", git = "https://github.com/turbohz/aoc_driver.git", features = ["solve"], branch = "thz" }
 derive_more = { version = "2", features = ["full"] }
 funty = "3.0.0-rc2"
 heapless = "0.9"
@@ -30,7 +30,7 @@ path = "src/lib.rs"
 
 [features]
 default = []
-solve = []
+submit = []
 analyze = []
 
 [lints.clippy]
