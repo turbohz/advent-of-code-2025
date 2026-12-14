@@ -172,4 +172,11 @@ mod test {
 		let expected = "357";
 		assert_eq!(actual,expected);
 	}
+
+	#[test]
+	fn test_part2_example() {
+		let actual = Part2::solve(EXAMPLE_INPUT).unwrap().to_string();
+		let expected = "3121910778619";
+		assert_eq!(actual,expected);
+	}
 }
